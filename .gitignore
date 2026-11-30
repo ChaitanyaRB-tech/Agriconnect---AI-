@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+
+# Production
+dist
+dist-ssr
+*.local
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Compiled API output (compiled by Vite — not needed in repo)
+api/**/*.js
+api/**/*.d.ts
+server/**/*.js
+server/**/*.d.ts
+vite.config.js
+vite.config.d.ts
